@@ -1,0 +1,26 @@
+import os
+API_FOOTBALL_KEY = "cdf4e1bd879fe741fb012b4b054e9fac"
+TOKEN = os.environ.get("BOT_TOKEN")
+if not TOKEN:
+    raise RuntimeError("Переменная окружения BOT_TOKEN не задана! Добавьте её в Secrets.")
+
+ADMIN_IDS = [
+    8413337840,
+    7395293179,
+    7637671496,
+]
+
+SALARY_COOLDOWN = 2 * 60 * 60
+
+BIZ_COOLDOWN = 3 * 60 * 60
+
+BANK_DEPOSIT_RATE_PER_HOUR = 0.005
+BANK_CREDIT_RATE_PER_HOUR  = 0.01
+CREDIT_LIMIT_MULT = 3
+
+REGISTRATION_CHAT_ID = -1003387594559
+REGISTRATION_TOPIC_ID = 1076
+GAME_CHAT_ID = -1003387594559
+GAME_CHAT_USERNAME = "BrilliantRP_cpm"  # fallback если ID неверный
+
+START_BALANCE = 150_000
